@@ -9,29 +9,66 @@
 
         <title> Krabby Patty's Website!</title>
         <link rel="stylesheet" href="style.css" />
+        <script src="script.js"></script>
     </head>
 
     <body>
         <header>
 
-            <div class="topnav">Krabby Patty Store</div>
+
+            <div class="topnav"> The Krusty Krab  &#127828;
+            </div>
+            <br>
             <nav>
                 <ul>
-                    <li><a class="active" href="#home">Home</a></li>
-                    <li><a href="#menu">Menu</a></li>
-                    <li><a href="#about">About Us</a></li>
+                    <li><a class="active" href="mainpatty.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
                     <li><a href="#fun-facts">Fun Facts</a></li>
                     <li><a href="#gallery">Gallery</a></li>
                     <li><a href="#quiz">Quiz</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
+                <!-- <br >-->
             </nav>
         </header>
+      <!-- MUSIC -->
+        <div id="music-toggle">
+          <button id="toggleButton">🔊</button>
+      </div>
+  
+      <audio id="backgroundMusic" loop>
+          <source src="music/krustykrabtheme.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+      </audio>
+
+        <br>
+        <br>
+        <br>
         <section id="home"> 
-        <h1>Welcome to Krabby Patty's Store!</h1>
-        <p> <i> "Home of the Best Krabby Patties Under the Sea!" </i> </p>
-        <button>Order Now!</button>
+        <h1 id = "heading">Welcome to Krusty Krab!</h1>
+        <p id="slogan"> "Home of the best Krabby Patties in the Sea!"</p>
+
+        <img class="burger" src="images/krabbypatty.png">
+        <br>
+        <!-- <svg width="900" height="300">
+            <defs>
+              <path id="curve"  d="M 10,50 Q 200,80 390,50" fill="transparent"/>
+            </defs>
+            <text fill="black" font-size="30">
+              <textPath href="#curve">
+                "Home of the Best Krabby Patties Under the Sea!"
+              </textPath>
+            </text>
+          </svg> -->
+       
+
+      
+        <button class="theme-button"> <a href = "menu.html"> Order Now! </a> </button>
         </section>
+        <br>
+        <br>
+        <br>
 
 
     </body>
